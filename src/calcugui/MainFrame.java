@@ -554,9 +554,9 @@ public class MainFrame extends javax.swing.JFrame {
         pnlCredits1Layout.setHorizontalGroup(
             pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlCredits1Layout.createSequentialGroup()
-                .addGap(39, 39, 39)
+                .addGap(40, 40, 40)
                 .addGroup(pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(btnWelcome5, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnWelcome5, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 24, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE))
                 .addContainerGap(825, Short.MAX_VALUE))
         );
@@ -564,10 +564,10 @@ public class MainFrame extends javax.swing.JFrame {
             pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlCredits1Layout.createSequentialGroup()
                 .addGap(154, 154, 154)
-                .addComponent(btnWelcome5, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(154, 154, 154)
+                .addComponent(btnWelcome5, javax.swing.GroupLayout.PREFERRED_SIZE, 27, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 149, Short.MAX_VALUE)
                 .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(151, Short.MAX_VALUE))
+                .addGap(154, 154, 154))
         );
 
         menuTab.addTab("tab6", pnlCredits1);
@@ -596,9 +596,7 @@ public class MainFrame extends javax.swing.JFrame {
 
     // Display LaTeX mathematical sentences inside JLabels
     private void displayMath(JLabel label, String latex) {
-        
         TeXFormula formula = new TeXFormula(latex);
-
         TeXIcon icon = formula.createTeXIcon(
             TeXConstants.STYLE_DISPLAY,
             20
@@ -610,12 +608,12 @@ public class MainFrame extends javax.swing.JFrame {
         label.setVerticalAlignment(SwingConstants.TOP);
 
         Container parent = label.getParent();
-
         if (parent != null) {
             parent.revalidate();
             parent.repaint();
         }
     }
+    
     
     private void setupSolutionPanel() {
         //pwor
