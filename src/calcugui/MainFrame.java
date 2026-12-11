@@ -57,6 +57,8 @@ public class MainFrame extends javax.swing.JFrame {
         combWRep = new javax.swing.JButton();
         btnPerm = new javax.swing.JButton();
         btnComb = new javax.swing.JButton();
+        btnCredits = new javax.swing.JButton();
+        jButton1 = new javax.swing.JButton();
         pnlPermWoRep2 = new calcugui.pnlPermWoRep();
         btnPWR = new javax.swing.JButton();
         btnCWOR = new javax.swing.JButton();
@@ -116,6 +118,9 @@ public class MainFrame extends javax.swing.JFrame {
         lblCWRstep4 = new javax.swing.JLabel();
         lblCWRstep2 = new javax.swing.JLabel();
         lblCWRstep1 = new javax.swing.JLabel();
+        pnlCredits1 = new calcugui.pnlCredits();
+        btnWelcome5 = new javax.swing.JButton();
+        btnExit = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -143,12 +148,22 @@ public class MainFrame extends javax.swing.JFrame {
         btnComb.setContentAreaFilled(false);
         btnComb.addActionListener(this::movetoCombWoRep);
 
+        btnCredits.setContentAreaFilled(false);
+        btnCredits.addActionListener(this::movetoCredits);
+
+        jButton1.setContentAreaFilled(false);
+        jButton1.addActionListener(this::systemExit);
+
         javax.swing.GroupLayout pnlWelcomeLayout = new javax.swing.GroupLayout(pnlWelcome);
         pnlWelcome.setLayout(pnlWelcomeLayout);
         pnlWelcomeLayout.setHorizontalGroup(
             pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlWelcomeLayout.createSequentialGroup()
-                .addGap(89, 89, 89)
+                .addGap(39, 39, 39)
+                .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(btnCredits, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE))
+                .addGap(27, 27, 27)
                 .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                     .addComponent(combWoRep, javax.swing.GroupLayout.DEFAULT_SIZE, 101, Short.MAX_VALUE)
                     .addComponent(permWoRep, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
@@ -160,26 +175,33 @@ public class MainFrame extends javax.swing.JFrame {
                 .addComponent(btnPerm, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(41, 41, 41)
                 .addComponent(btnComb, javax.swing.GroupLayout.PREFERRED_SIZE, 201, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(76, Short.MAX_VALUE))
+                .addContainerGap(53, Short.MAX_VALUE))
         );
         pnlWelcomeLayout.setVerticalGroup(
             pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(pnlWelcomeLayout.createSequentialGroup()
-                .addGap(88, 88, 88)
-                .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(permWRep, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(permWoRep, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(combWoRep, javax.swing.GroupLayout.DEFAULT_SIZE, 170, Short.MAX_VALUE)
-                    .addComponent(combWRep, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                .addContainerGap(72, Short.MAX_VALUE))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlWelcomeLayout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                     .addComponent(btnPerm, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addComponent(btnComb, javax.swing.GroupLayout.DEFAULT_SIZE, 51, Short.MAX_VALUE))
                 .addGap(119, 119, 119))
+            .addGroup(pnlWelcomeLayout.createSequentialGroup()
+                .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlWelcomeLayout.createSequentialGroup()
+                        .addGap(88, 88, 88)
+                        .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(permWRep, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(permWoRep, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(combWoRep, javax.swing.GroupLayout.DEFAULT_SIZE, 170, Short.MAX_VALUE)
+                            .addComponent(combWRep, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addGroup(pnlWelcomeLayout.createSequentialGroup()
+                        .addGap(243, 243, 243)
+                        .addComponent(btnCredits, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(67, 67, 67)
+                        .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 27, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(19, 78, Short.MAX_VALUE))
         );
 
         menuTab.addTab("tab3", pnlWelcome);
@@ -520,6 +542,35 @@ public class MainFrame extends javax.swing.JFrame {
         pnlCombWRep1.add(jScrollPane4, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 300, 660, 180));
 
         menuTab.addTab("tab5", pnlCombWRep1);
+
+        btnWelcome5.setContentAreaFilled(false);
+        btnWelcome5.addActionListener(this::movetoWelcome);
+
+        btnExit.setContentAreaFilled(false);
+        btnExit.addActionListener(this::systemExit);
+
+        javax.swing.GroupLayout pnlCredits1Layout = new javax.swing.GroupLayout(pnlCredits1);
+        pnlCredits1.setLayout(pnlCredits1Layout);
+        pnlCredits1Layout.setHorizontalGroup(
+            pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlCredits1Layout.createSequentialGroup()
+                .addGap(39, 39, 39)
+                .addGroup(pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(btnWelcome5, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE))
+                .addContainerGap(825, Short.MAX_VALUE))
+        );
+        pnlCredits1Layout.setVerticalGroup(
+            pnlCredits1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlCredits1Layout.createSequentialGroup()
+                .addGap(154, 154, 154)
+                .addComponent(btnWelcome5, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(154, 154, 154)
+                .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(151, Short.MAX_VALUE))
+        );
+
+        menuTab.addTab("tab6", pnlCredits1);
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -879,6 +930,24 @@ public class MainFrame extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_calculateCWR
 
+    private void movetoCredits(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_movetoCredits
+        menuTab.setSelectedIndex(5);
+    }//GEN-LAST:event_movetoCredits
+
+    private void systemExit(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_systemExit
+        int confirm = JOptionPane.showConfirmDialog(
+            this,
+            "Are you sure you want to exit?",
+            "Confirm Exit",
+            JOptionPane.YES_NO_OPTION,
+            JOptionPane.QUESTION_MESSAGE
+        );
+
+        if (confirm == JOptionPane.YES_OPTION) {
+            System.exit(0);
+        }
+    }//GEN-LAST:event_systemExit
+
     private void setscrollbar(javax.swing.JScrollPane scroll){
         scroll.setOpaque(false);
         scroll.getViewport().setOpaque(false);
@@ -936,6 +1005,8 @@ public class MainFrame extends javax.swing.JFrame {
     private javax.swing.JButton btnCWR2;
     private javax.swing.JButton btnClearPWoR;
     private javax.swing.JButton btnComb;
+    private javax.swing.JButton btnCredits;
+    private javax.swing.JButton btnExit;
     private javax.swing.JButton btnPWOR1;
     private javax.swing.JButton btnPWOR2;
     private javax.swing.JButton btnPWOR3;
@@ -951,11 +1022,13 @@ public class MainFrame extends javax.swing.JFrame {
     private javax.swing.JButton btnWelcome1;
     private javax.swing.JButton btnWelcome2;
     private javax.swing.JButton btnWelcome3;
+    private javax.swing.JButton btnWelcome5;
     private javax.swing.JButton btnclearPWoR1;
     private javax.swing.JButton btnclearPWoR2;
     private javax.swing.JButton btnclearPWoR3;
     private javax.swing.JButton combWRep;
     private javax.swing.JButton combWoRep;
+    private javax.swing.JButton jButton1;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
@@ -985,6 +1058,7 @@ public class MainFrame extends javax.swing.JFrame {
     private javax.swing.JButton permWoRep;
     private calcugui.pnlCombWRep pnlCombWRep1;
     private calcugui.pnlCombWoRep pnlCombWoRep1;
+    private calcugui.pnlCredits pnlCredits1;
     private calcugui.pnlPermWRep pnlPermWRep1;
     private calcugui.pnlPermWoRep pnlPermWoRep2;
     private calcugui.pnlWelcome pnlWelcome;
