@@ -879,24 +879,6 @@ public class MainFrame extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_calculateCWR
 
-    private String wrapNumber(String number, int digitsPerLine) {
-        StringBuilder result = new StringBuilder();
-
-        for (int i = 0; i < number.length(); i += digitsPerLine) {
-
-            if (i > 0) {
-                result.append("\\\\");
-            }
-
-            result.append(number.substring(
-                i,
-                Math.min(i + digitsPerLine, number.length())
-            ));
-        }
-
-        return "\\begin{array}{c}" + result + "\\end{array}";
-    }
-   
     private void setscrollbar(javax.swing.JScrollPane scroll){
         scroll.setOpaque(false);
         scroll.getViewport().setOpaque(false);
