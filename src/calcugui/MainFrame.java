@@ -27,15 +27,18 @@ public class MainFrame extends javax.swing.JFrame {
         setupSolutionPanel();
         setscrollbar(jScrollPane1);
         setscrollbar(jScrollPane2);
+        setscrollbar(jScrollPane3);
+        setscrollbar(jScrollPane4);
         jScrollPane1.getVerticalScrollBar().setUnitIncrement(20);
         jScrollPane2.getVerticalScrollBar().setUnitIncrement(20);
+        jScrollPane3.getVerticalScrollBar().setUnitIncrement(20);
+        jScrollPane4.getVerticalScrollBar().setUnitIncrement(20);
         toinvis(txtPWRN,txtPWRR);
         toinvis(txtPWRN1,txtPWRR1);
         toinvis(txtPWRN2,txtPWRR2);
         toinvis(txtPWRN3,txtPWRR3);
     }
-    
-
+   
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -93,6 +96,11 @@ public class MainFrame extends javax.swing.JFrame {
         txtPWRR2 = new javax.swing.JTextField();
         txtPWRN2 = new javax.swing.JTextField();
         jScrollPane3 = new javax.swing.JScrollPane();
+        jPanel5 = new javax.swing.JPanel();
+        lblCWoRstep3 = new javax.swing.JLabel();
+        lblCWoRstep4 = new javax.swing.JLabel();
+        lblCWoRstep2 = new javax.swing.JLabel();
+        lblCWoRstep1 = new javax.swing.JLabel();
         pnlCombWRep1 = new calcugui.pnlCombWRep();
         btnPWR3 = new javax.swing.JButton();
         btnPWOR3 = new javax.swing.JButton();
@@ -102,8 +110,12 @@ public class MainFrame extends javax.swing.JFrame {
         btnSubmitPWoR3 = new javax.swing.JButton();
         txtPWRR3 = new javax.swing.JTextField();
         txtPWRN3 = new javax.swing.JTextField();
-        jPanel2 = new javax.swing.JPanel();
         jScrollPane4 = new javax.swing.JScrollPane();
+        jPanel6 = new javax.swing.JPanel();
+        lblCWRstep3 = new javax.swing.JLabel();
+        lblCWRstep4 = new javax.swing.JLabel();
+        lblCWRstep2 = new javax.swing.JLabel();
+        lblCWRstep1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -148,7 +160,7 @@ public class MainFrame extends javax.swing.JFrame {
                 .addComponent(btnPerm, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(41, 41, 41)
                 .addComponent(btnComb, javax.swing.GroupLayout.PREFERRED_SIZE, 201, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(53, Short.MAX_VALUE))
+                .addContainerGap(76, Short.MAX_VALUE))
         );
         pnlWelcomeLayout.setVerticalGroup(
             pnlWelcomeLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -337,184 +349,175 @@ public class MainFrame extends javax.swing.JFrame {
 
         menuTab.addTab("tab3", pnlPermWRep1);
 
+        pnlCombWoRep1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
         btnCWR2.setContentAreaFilled(false);
         btnCWR2.addActionListener(this::movetoCombWRep);
+        pnlCombWoRep1.add(btnCWR2, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 355, 30, 30));
 
         btnPWOR2.setContentAreaFilled(false);
         btnPWOR2.addActionListener(this::movetoPermWoRep);
+        pnlCombWoRep1.add(btnPWOR2, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 152, 30, 30));
 
         btnPWR2.setContentAreaFilled(false);
         btnPWR2.addActionListener(this::movetoPermWRep);
+        pnlCombWoRep1.add(btnPWR2, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 220, 30, 30));
 
         btnWelcome2.setContentAreaFilled(false);
         btnWelcome2.addActionListener(this::movetoWelcome);
+        pnlCombWoRep1.add(btnWelcome2, new org.netbeans.lib.awtextra.AbsoluteConstraints(840, 437, 37, 37));
 
         btnclearPWoR1.setContentAreaFilled(false);
+        btnclearPWoR1.addActionListener(this::clearCWoR);
+        pnlCombWoRep1.add(btnclearPWoR1, new org.netbeans.lib.awtextra.AbsoluteConstraints(105, 220, 80, 26));
 
         btnSubmitPWoR1.setContentAreaFilled(false);
+        btnSubmitPWoR1.addActionListener(this::calculateCwoR);
+        pnlCombWoRep1.add(btnSubmitPWoR1, new org.netbeans.lib.awtextra.AbsoluteConstraints(697, 217, 86, 30));
 
         txtPWRR2.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
         txtPWRR2.setForeground(new java.awt.Color(255, 255, 255));
+        pnlCombWoRep1.add(txtPWRR2, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 183, 610, -1));
 
         txtPWRN2.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
         txtPWRN2.setForeground(new java.awt.Color(255, 255, 255));
+        pnlCombWoRep1.add(txtPWRN2, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 143, 610, -1));
 
-        javax.swing.GroupLayout pnlCombWoRep1Layout = new javax.swing.GroupLayout(pnlCombWoRep1);
-        pnlCombWoRep1.setLayout(pnlCombWoRep1Layout);
-        pnlCombWoRep1Layout.setHorizontalGroup(
-            pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                .addGap(39, 39, 39)
-                .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                        .addGap(70, 70, 70)
-                        .addComponent(btnclearPWoR1)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(btnSubmitPWoR1, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                        .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                                .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(btnPWR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(btnPWOR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(109, 109, 109)
-                                .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(txtPWRR2, javax.swing.GroupLayout.PREFERRED_SIZE, 595, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(txtPWRN2, javax.swing.GroupLayout.PREFERRED_SIZE, 595, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                            .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                                .addComponent(btnCWR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(60, 60, 60)
-                                .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 648, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                        .addGap(0, 11, Short.MAX_VALUE)))
-                .addGap(108, 108, 108))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlCombWoRep1Layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(btnWelcome2, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(14, 14, 14))
+        jScrollPane3.setBorder(null);
+        jScrollPane3.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
+
+        jPanel5.setBackground(new java.awt.Color(26, 27, 52));
+
+        lblCWoRstep3.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWoRstep3.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWoRstep4.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWoRstep4.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWoRstep2.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWoRstep2.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWoRstep1.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWoRstep1.setForeground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
+        jPanel5.setLayout(jPanel5Layout);
+        jPanel5Layout.setHorizontalGroup(
+            jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel5Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWoRstep1)
+                    .addComponent(lblCWoRstep2))
+                .addGap(264, 264, 264)
+                .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWoRstep3)
+                    .addComponent(lblCWoRstep4))
+                .addContainerGap(712, Short.MAX_VALUE))
         );
-        pnlCombWoRep1Layout.setVerticalGroup(
-            pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlCombWoRep1Layout.createSequentialGroup()
-                .addContainerGap(139, Short.MAX_VALUE)
-                .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlCombWoRep1Layout.createSequentialGroup()
-                        .addComponent(txtPWRN2, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(txtPWRR2, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(btnclearPWoR1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(btnSubmitPWoR1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlCombWoRep1Layout.createSequentialGroup()
-                        .addComponent(btnPWOR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(47, 47, 47)
-                        .addComponent(btnPWR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(52, 52, 52)
-                .addGroup(pnlCombWoRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addGroup(pnlCombWoRep1Layout.createSequentialGroup()
-                        .addComponent(btnCWR2, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(57, 57, 57)
-                        .addComponent(btnWelcome2, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 176, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(37, 37, 37))
+        jPanel5Layout.setVerticalGroup(
+            jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel5Layout.createSequentialGroup()
+                .addGap(19, 19, 19)
+                .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWoRstep1)
+                    .addComponent(lblCWoRstep3))
+                .addGap(71, 71, 71)
+                .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWoRstep2)
+                    .addComponent(lblCWoRstep4))
+                .addContainerGap(90, Short.MAX_VALUE))
         );
+
+        jScrollPane3.setViewportView(jPanel5);
+
+        pnlCombWoRep1.add(jScrollPane3, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 300, 660, 180));
 
         menuTab.addTab("tab4", pnlCombWoRep1);
 
+        pnlCombWRep1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
         btnPWR3.setContentAreaFilled(false);
         btnPWR3.addActionListener(this::movetoPermWRep);
+        pnlCombWRep1.add(btnPWR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 220, 30, 30));
 
         btnPWOR3.setContentAreaFilled(false);
         btnPWOR3.addActionListener(this::movetoPermWoRep);
+        pnlCombWRep1.add(btnPWOR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 152, 30, 30));
 
         btnCWOR3.setContentAreaFilled(false);
         btnCWOR3.addActionListener(this::movetoCombWoRep);
+        pnlCombWRep1.add(btnCWOR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(35, 290, 30, 30));
 
         btnWelcome3.setContentAreaFilled(false);
         btnWelcome3.addActionListener(this::movetoWelcome);
+        pnlCombWRep1.add(btnWelcome3, new org.netbeans.lib.awtextra.AbsoluteConstraints(840, 437, 37, 37));
 
         btnclearPWoR3.setContentAreaFilled(false);
+        btnclearPWoR3.addActionListener(this::clearCWR);
+        pnlCombWRep1.add(btnclearPWoR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(105, 220, 80, 26));
 
         btnSubmitPWoR3.setContentAreaFilled(false);
+        btnSubmitPWoR3.addActionListener(this::calculateCWR);
+        pnlCombWRep1.add(btnSubmitPWoR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(697, 217, 86, 30));
 
         txtPWRR3.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
         txtPWRR3.setForeground(new java.awt.Color(255, 255, 255));
+        pnlCombWRep1.add(txtPWRR3, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 183, 610, -1));
 
         txtPWRN3.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
         txtPWRN3.setForeground(new java.awt.Color(255, 255, 255));
+        pnlCombWRep1.add(txtPWRN3, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 143, 610, -1));
 
-        jPanel2.setBackground(new java.awt.Color(255, 255, 255));
-        jPanel2.setForeground(new java.awt.Color(255, 255, 255));
+        jScrollPane4.setBorder(null);
+        jScrollPane4.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
+        jPanel6.setBackground(new java.awt.Color(26, 27, 52));
+
+        lblCWRstep3.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWRstep3.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWRstep4.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWRstep4.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWRstep2.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWRstep2.setForeground(new java.awt.Color(255, 255, 255));
+
+        lblCWRstep1.setFont(new java.awt.Font("Consolas", 1, 16)); // NOI18N
+        lblCWRstep1.setForeground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout jPanel6Layout = new javax.swing.GroupLayout(jPanel6);
+        jPanel6.setLayout(jPanel6Layout);
+        jPanel6Layout.setHorizontalGroup(
+            jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel6Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWRstep1)
+                    .addComponent(lblCWRstep2))
+                .addGap(264, 264, 264)
+                .addGroup(jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWRstep3)
+                    .addComponent(lblCWRstep4))
+                .addContainerGap(712, Short.MAX_VALUE))
         );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 0, Short.MAX_VALUE)
+        jPanel6Layout.setVerticalGroup(
+            jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel6Layout.createSequentialGroup()
+                .addGap(19, 19, 19)
+                .addGroup(jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWRstep1)
+                    .addComponent(lblCWRstep3))
+                .addGap(71, 71, 71)
+                .addGroup(jPanel6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblCWRstep2)
+                    .addComponent(lblCWRstep4))
+                .addContainerGap(90, Short.MAX_VALUE))
         );
 
-        javax.swing.GroupLayout pnlCombWRep1Layout = new javax.swing.GroupLayout(pnlCombWRep1);
-        pnlCombWRep1.setLayout(pnlCombWRep1Layout);
-        pnlCombWRep1Layout.setHorizontalGroup(
-            pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(pnlCombWRep1Layout.createSequentialGroup()
-                .addGap(40, 40, 40)
-                .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnCWOR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnPWR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnPWOR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(46, 46, 46)
-                .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(pnlCombWRep1Layout.createSequentialGroup()
-                        .addComponent(btnclearPWoR3)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(btnSubmitPWoR3, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                    .addGroup(pnlCombWRep1Layout.createSequentialGroup()
-                        .addGap(9, 9, 9)
-                        .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 648, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                .addComponent(txtPWRR3, javax.swing.GroupLayout.PREFERRED_SIZE, 595, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addComponent(txtPWRN3, javax.swing.GroupLayout.PREFERRED_SIZE, 595, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 40, Short.MAX_VALUE)))
-                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(27, 27, 27)
-                .addComponent(btnWelcome3, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap())
-        );
-        pnlCombWRep1Layout.setVerticalGroup(
-            pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlCombWRep1Layout.createSequentialGroup()
-                .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addGroup(pnlCombWRep1Layout.createSequentialGroup()
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(txtPWRN3, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(txtPWRR3, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(pnlCombWRep1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(btnclearPWoR3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(btnSubmitPWoR3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 31, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(51, 51, 51)
-                        .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 176, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(1, 1, 1))
-                    .addGroup(pnlCombWRep1Layout.createSequentialGroup()
-                        .addGap(151, 151, 151)
-                        .addComponent(btnPWOR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(47, 47, 47)
-                        .addComponent(btnPWR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(43, 43, 43)
-                        .addComponent(btnCWOR3, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 127, Short.MAX_VALUE)
-                        .addComponent(btnWelcome3, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(36, 36, 36))
-            .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-        );
+        jScrollPane4.setViewportView(jPanel6);
+
+        pnlCombWRep1.add(jScrollPane4, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 300, 660, 180));
 
         menuTab.addTab("tab5", pnlCombWRep1);
 
@@ -539,13 +542,10 @@ public class MainFrame extends javax.swing.JFrame {
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
-    
 
-
-
-    // Display LaTeX mathematical notation inside JLabel
+    // Display LaTeX mathematical sentences inside JLabels
     private void displayMath(JLabel label, String latex) {
-
+        
         TeXFormula formula = new TeXFormula(latex);
 
         TeXIcon icon = formula.createTeXIcon(
@@ -565,38 +565,28 @@ public class MainFrame extends javax.swing.JFrame {
             parent.repaint();
         }
     }
-
-    private void updateSolutionPanel() {
-
-        int totalHeight = 40;
-
-        for (JLabel label : new JLabel[]{
-            lblPWoRstep1, lblPWoRstep2, lblPWoRstep3, lblPWoRstep4
-        }) {
-            if (label.getIcon() != null) {
-                totalHeight += label.getIcon().getIconHeight() + 30;
-            }
-        }
-
-        jPanel3.setPreferredSize(
-            new Dimension(620, totalHeight)
-        );
-
-        jPanel3.revalidate();
-        jScrollPane1.revalidate();
-        jScrollPane1.repaint();
-    }
     
     private void setupSolutionPanel() {
+        //pwor
         setupPanel(jPanel3, jScrollPane1, new JLabel[]{
             lblPWoRstep1, lblPWoRstep2,
             lblPWoRstep3, lblPWoRstep4
         });
-
+        //pwr
         setupPanel(jPanel4, jScrollPane2, new JLabel[]{
             lblPWRstep1, lblPWRstep2,
             lblPWRstep3
         });
+        //cwor
+        setupPanel(jPanel5, jScrollPane3, new JLabel[]{
+            lblCWoRstep1, lblCWoRstep2,
+            lblCWoRstep3, lblCWoRstep4
+        });
+        //cwr
+        setupPanel(jPanel6, jScrollPane4, new JLabel[]{
+            lblCWRstep1, lblCWRstep2,
+            lblCWRstep3, lblCWRstep4
+        });    
     }
     
     private void setupPanel(JPanel panel, JScrollPane scrollPane, JLabel[] steps) {
@@ -773,6 +763,122 @@ public class MainFrame extends javax.swing.JFrame {
         jScrollPane2.getVerticalScrollBar().setValue(0);
     }//GEN-LAST:event_clearPWR
 
+    private void clearCWoR(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_clearCWoR
+        txtPWRN2.setText("");
+        txtPWRR2.setText("");
+
+        JLabel[] steps = {
+            lblCWoRstep1,
+            lblCWoRstep2,
+            lblCWoRstep3,
+            lblCWoRstep4
+        };
+
+        for (JLabel label : steps) {
+            label.setText("");
+            label.setIcon(null);
+        }
+
+        jPanel5.revalidate();
+        jPanel5.repaint();
+
+        jScrollPane3.getVerticalScrollBar().setValue(0);
+    }//GEN-LAST:event_clearCWoR
+
+    private void calculateCwoR(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_calculateCwoR
+        try {
+            int n = Integer.parseInt(txtPWRN2.getText().trim());
+            int r = Integer.parseInt(txtPWRR2.getText().trim());
+
+            SolGen sol = new SolGen();
+            String[] solution = sol.CombWOrepSolGen(n, r);
+
+            displayMath(lblCWoRstep1, solution[0]);
+            displayMath(lblCWoRstep2, solution[1]);
+            displayMath(lblCWoRstep3, solution[2]);
+            displayMath(lblCWoRstep4, solution[3]);
+
+            jPanel5.revalidate();
+            jPanel5.repaint();
+
+            jScrollPane3.getVerticalScrollBar().setValue(0);
+
+        } catch (NumberFormatException e) {
+            JOptionPane.showMessageDialog(
+                this,
+                "Please enter valid whole numbers.",
+                "Invalid Input",
+                JOptionPane.ERROR_MESSAGE
+            );
+
+        } catch (IllegalArgumentException e) {
+            JOptionPane.showMessageDialog(
+                this,
+                e.getMessage(),
+                "Invalid Values",
+                JOptionPane.ERROR_MESSAGE
+            );
+        }
+    }//GEN-LAST:event_calculateCwoR
+
+    private void clearCWR(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_clearCWR
+        txtPWRN3.setText("");
+        txtPWRR3.setText("");
+
+        JLabel[] steps = {
+            lblCWRstep1,
+            lblCWRstep2,
+            lblCWRstep3,
+            lblCWRstep4
+        };
+
+        for (JLabel label : steps) {
+            label.setText("");
+            label.setIcon(null);
+        }
+
+        jPanel6.revalidate();
+        jPanel6.repaint();
+
+        jScrollPane4.getVerticalScrollBar().setValue(0);
+    }//GEN-LAST:event_clearCWR
+
+    private void calculateCWR(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_calculateCWR
+        try {
+            int n = Integer.parseInt(txtPWRN3.getText().trim());
+            int r = Integer.parseInt(txtPWRR3.getText().trim());
+
+            SolGen sol = new SolGen();
+            String[] solution = sol.CombWrepSolGen(n, r);
+
+            displayMath(lblCWRstep1, solution[0]);
+            displayMath(lblCWRstep2, solution[1]);
+            displayMath(lblCWRstep3, solution[2]);
+            displayMath(lblCWRstep4, solution[3]);
+
+            jPanel6.revalidate();
+            jPanel6.repaint();
+
+            jScrollPane4.getVerticalScrollBar().setValue(0);
+
+        } catch (NumberFormatException e) {
+            JOptionPane.showMessageDialog(
+                this,
+                "Please enter valid whole numbers.",
+                "Invalid Input",
+                JOptionPane.ERROR_MESSAGE
+            );
+
+        } catch (IllegalArgumentException e) {
+            JOptionPane.showMessageDialog(
+                this,
+                e.getMessage(),
+                "Invalid Values",
+                JOptionPane.ERROR_MESSAGE
+            );
+        }
+    }//GEN-LAST:event_calculateCWR
+
     private String wrapNumber(String number, int digitsPerLine) {
         StringBuilder result = new StringBuilder();
 
@@ -790,9 +896,7 @@ public class MainFrame extends javax.swing.JFrame {
 
         return "\\begin{array}{c}" + result + "\\end{array}";
     }
-    
-    
-    
+   
     private void setscrollbar(javax.swing.JScrollPane scroll){
         scroll.setOpaque(false);
         scroll.getViewport().setOpaque(false);
@@ -816,9 +920,6 @@ public class MainFrame extends javax.swing.JFrame {
         textField2.setBorder(null);
     }
 
-
-   
-    
     /**
      * @param args the command line arguments
      */
@@ -874,13 +975,22 @@ public class MainFrame extends javax.swing.JFrame {
     private javax.swing.JButton combWRep;
     private javax.swing.JButton combWoRep;
     private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
+    private javax.swing.JPanel jPanel5;
+    private javax.swing.JPanel jPanel6;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JScrollPane jScrollPane4;
+    private javax.swing.JLabel lblCWRstep1;
+    private javax.swing.JLabel lblCWRstep2;
+    private javax.swing.JLabel lblCWRstep3;
+    private javax.swing.JLabel lblCWRstep4;
+    private javax.swing.JLabel lblCWoRstep1;
+    private javax.swing.JLabel lblCWoRstep2;
+    private javax.swing.JLabel lblCWoRstep3;
+    private javax.swing.JLabel lblCWoRstep4;
     private javax.swing.JLabel lblPWRstep1;
     private javax.swing.JLabel lblPWRstep2;
     private javax.swing.JLabel lblPWRstep3;

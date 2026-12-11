@@ -47,4 +47,46 @@ public class SolGen {
 
         return solution;
     }
+    public String[] CombWOrepSolGen(int n, int r) {
+
+        String[] solution = new String[4];
+
+        BigInteger answer = CombCalcu.combWOrep(n, r);
+
+        solution[0] =
+            "{}^nC_r = \\frac{n!}{r!(n-r)!}";
+
+        solution[1] =
+            "{}^" + n + "C_{" + r + "} = "
+            + "\\frac{" + n + "!}{" + r + "!(" + n + "-" + r + ")!}";
+
+        solution[2] =
+            "= \\frac{" + n + "!}{" + r + "!(" + (n-r) + ")!}";
+
+        solution[3] =
+            "= " + answer.toString();
+
+        return solution;
+    }
+    public String[] CombWrepSolGen(int n, int r) {
+
+        String[] solution = new String[4];
+
+        BigInteger answer = CombCalcu.combWrep(n, r);
+
+        solution[0] =
+            "{}^nC_r = \\frac{(n+r-1)!}{r!(n-1)!}";
+
+        solution[1] =
+            "{}^" + n + "C_{" + r + "} = "
+            + "\\frac{(" + n + "+" + r + "-1)!}{" + r + "!(" + n + "-1)!}";
+
+        solution[2] =
+            "= \\frac{" + (n+r-1) + "!}{" + r + "!(" + (n-1) + ")!}";
+
+        solution[3] =
+            "= " + answer.toString();
+
+        return solution;
+    }
 }
