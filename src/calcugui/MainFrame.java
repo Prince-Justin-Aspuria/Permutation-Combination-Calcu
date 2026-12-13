@@ -25,7 +25,7 @@ public class MainFrame extends javax.swing.JFrame {
     public MainFrame() {
         initComponents();
         setIconImage(new javax.swing.ImageIcon(
-            getClass().getResource("/images/pcalc_icon.png")
+            getClass().getResource("/calcugui/images/pcalc_icon.png")
         ).getImage());
         setupSolutionPanel();
         setscrollbar(jScrollPane1);
