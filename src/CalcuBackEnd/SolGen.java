@@ -5,6 +5,8 @@
 package CalcuBackEnd;
 
 import java.math.BigInteger;
+import calcugui.MainFrame;
+
 /**
  *
  * @author justi
@@ -27,7 +29,7 @@ public class SolGen {
             "= \\frac{" + n + "!}{" + (n-r) + "!}";
 
         solution[3] =
-            "= " + answer.toString();
+            "= " + MainFrame.formatAnswer(answer);
 
         return solution;
     }
@@ -43,7 +45,7 @@ public class SolGen {
         solution[1] = "{}^" + n + "P_{" + r + "} = "
                 + n + "^{" + r + "}";
 
-        solution[2] = "= " + answer.toString();
+        solution[2] = "= " + MainFrame.formatAnswer(answer);
 
         return solution;
     }
@@ -64,7 +66,7 @@ public class SolGen {
             "= \\frac{" + n + "!}{" + r + "!(" + (n-r) + ")!}";
 
         solution[3] =
-            "= " + answer.toString();
+            "= " + MainFrame.formatAnswer(answer);
 
         return solution;
     }
@@ -85,7 +87,7 @@ public class SolGen {
             "= \\frac{" + (n+r-1) + "!}{" + r + "!(" + (n-1) + ")!}";
 
         solution[3] =
-            "= " + answer.toString();
+            "= " + MainFrame.formatAnswer(answer);
 
         return solution;
     }

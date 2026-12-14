@@ -963,6 +963,21 @@ public class MainFrame extends javax.swing.JFrame {
         scroll.getVerticalScrollBar().setUnitIncrement(20);
     }
     
+    public static String formatAnswer(BigInteger answer) {
+        String number = answer.toString();
+
+        if (number.length() <= 30) {
+            return number;
+        }
+
+        BigDecimal scientific = new BigDecimal(answer)
+                .round(new MathContext(3, RoundingMode.HALF_UP));
+
+        String[] parts = scientific.toString().split("E");
+
+        return parts[0] + "\\times 10^{" + parts[1].replace("+", "") + "}";
+    }
+    
     private void toinvis(JTextField textField, JTextField textField2){
         textField.setOpaque(false);
         textField.setBackground(new java.awt.Color(0, 0, 0, 0));
