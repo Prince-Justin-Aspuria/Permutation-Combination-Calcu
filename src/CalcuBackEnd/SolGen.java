@@ -22,7 +22,7 @@ public class SolGen {
             "{}^nP_r = \\frac{n!}{(n-r)!}";
 
         solution[1] =
-            "{}^" + n + "P_{" + r + "} = "
+            "{}^{" + n + "}P_{" + r + "} = "
             + "\\frac{" + n + "!}{(" + n + "-" + r + ")!}";
 
         solution[2] =
@@ -42,7 +42,7 @@ public class SolGen {
 
         solution[0] = "{}^nP_r = n^r";
 
-        solution[1] = "{}^" + n + "P_{" + r + "} = "
+        solution[1] = "{}^{" + n + "}P_{" + r + "} = "
                 + n + "^{" + r + "}";
 
         solution[2] = "= " + MainFrame.formatAnswer(answer);
@@ -59,7 +59,7 @@ public class SolGen {
             "{}^nC_r = \\frac{n!}{r!(n-r)!}";
 
         solution[1] =
-            "{}^" + n + "C_{" + r + "} = "
+            "{}^{" + n + "}C_{" + r + "} = "
             + "\\frac{" + n + "!}{" + r + "!(" + n + "-" + r + ")!}";
 
         solution[2] =
@@ -80,7 +80,7 @@ public class SolGen {
             "{}^nC_r = \\frac{(n+r-1)!}{r!(n-1)!}";
 
         solution[1] =
-            "{}^" + n + "C_{" + r + "} = "
+            "{}^{" + n + "}C_{" + r + "} = "
             + "\\frac{(" + n + "+" + r + "-1)!}{" + r + "!(" + n + "-1)!}";
 
         solution[2] =
